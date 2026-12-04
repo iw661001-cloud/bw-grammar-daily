@@ -648,5 +648,25 @@
       "If + 主詞 + should/were to + 原形動詞",
       "不會用 should 引導"
     ]
+  },
+  {
+    "id": "tg-35",
+    "category": "分詞構句",
+    "question": "Our company recently signed a distribution agreement ______ twelve countries across Southeast Asia.",
+    "chinese": "我們公司最近簽了一份涵蓋東南亞十二個國家的經銷合約。",
+    "options": [
+      "spanning",
+      "spans",
+      "has spanned",
+      "is spanned"
+    ],
+    "answerIndex": 0,
+    "explanation": "句中已經有主要動詞 signed，空格不能再放一個有時態的動詞，只能用現在分詞 spanning 帶出片語，修飾前面的名詞 agreement（涵蓋⋯的合約）。這句可以還原成 an agreement that spans twelve countries，關係代名詞 that 省略後，動詞 spans 要改成分詞 spanning。spans、has spanned 都是有時態的動詞，會讓一句出現兩個主要動詞；is spanned 是被動語態，意思和文法都不對。（順便複習：關係子句簡化成分詞片語；主動用 V-ing，被動用 p.p.，例如 a report attached to the email）",
+    "optionNotes": [
+      "現在分詞・涵蓋、橫跨（修飾名詞）",
+      "動詞第三人稱單數現在式・涵蓋",
+      "動詞現在完成式・已涵蓋",
+      "被動語態・被涵蓋"
+    ]
   }
 ]
